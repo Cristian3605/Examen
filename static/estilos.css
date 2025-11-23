@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 30px;
+}
+
+.boton {
+    display: inline-block;
+    width: 120px;
+    height: 120px;
+    line-height: 120px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 12px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.boton-morado {
+    background-color: #7b3cb7;
+}
+
+.boton-verde {
+    background-color: #16a34a;
+}
+
+.form-container {
+    width: 350px;
+    margin: 50px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.form-container h1 {
+    font-weight: bold;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.boton-calcular {
+    display: block;
+    width: 150px;
+    margin: 20px auto 0;
+    padding: 10px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+    .boton-calcular:hover {
+        background-color: #2563eb;
+    }
+
+p {
+    text-align: left;
+    margin-top: 20px;
+    font-size: 16px;
+}
